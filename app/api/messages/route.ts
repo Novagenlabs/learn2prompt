@@ -1,8 +1,8 @@
 import { streamText } from 'ai';
 import { createAnthropic } from '@ai-sdk/anthropic';
 
-// Force static export for Capacitor (note: this API won't work in static mode)
-export const dynamic = 'force-static';
+// Force dynamic rendering so POST requests work at runtime
+export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
   try {
